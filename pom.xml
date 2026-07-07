@@ -13,10 +13,10 @@
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
 		<!--
-			<hibernate.version>6.5.2.Final</hibernate.version>
-    		<hibernate.version>7.0.10.Final</hibernate.version>
-			-->
 		<hibernate.version>6.6.53.Final</hibernate.version>
+			<hibernate.version>6.5.2.Final</hibernate.version>
+			-->
+    		<hibernate.version>7.4.4.Final</hibernate.version>
 	</properties>
 
 	<dependencies>

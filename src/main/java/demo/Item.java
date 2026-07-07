@@ -9,7 +9,7 @@ public class Item {
 
 	private Long id;
 
-	private Long containerId;
+	private String name;
 
 	@Id
 	@Column(name = "ITM_ID")
@@ -21,13 +21,13 @@ public class Item {
 		this.id = id;
 	}
 
-	@Column(name = "ITM_CTR_ID")
-	public Long getContainerId() {
-		return containerId;
+	@Column(name = "ITM_NAME")
+	public String getName() {
+		return name;
 	}
 
-	public void setContainerId(Long containerId) {
-		this.containerId = containerId;
+	public void setName(String name) {
+		this.name = name;
 	}
 
 }
